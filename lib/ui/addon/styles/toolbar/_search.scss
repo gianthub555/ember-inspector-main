@@ -1,0 +1,15 @@
+.toolbar-search input {
+  border: 1px solid var(--base05);
+  height: calc(var(--toolbar-height) - 7px);
+  width: 175px;
+}
+
+.toolbar-search-clear-button {
+  top: 3px;
+
+  svg {
+    path {
+      fill: var(--base11);
+    }
+  }
+}

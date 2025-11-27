@@ -1,0 +1,43 @@
+.toolbar-radio {
+  background: var(--base02);
+  border: none;
+  border-radius: 2px;
+  color: var(--base14);
+  cursor: default;
+  display: inline-block;
+  font-size: 1.2rem;
+  line-height: 18px;
+  margin-left: 2px;
+  margin-right: 2px;
+  padding: 0 6px;
+  position: relative;
+  vertical-align: middle;
+}
+
+.toolbar-radio:active,
+.toolbar-radio:hover,
+.toolbar-radio:focus,
+.toolbar-radio.active {
+  outline: none;
+}
+
+.toolbar-radio-first {
+  margin-left: 4px;
+}
+
+.toolbar-radio-last {
+  margin-right: 4px;
+}
+
+.toolbar-radio:hover {
+  background: var(--base04);
+}
+
+.toolbar-radio:active {
+  background: var(--base00);
+}
+
+.toolbar-radio.active {
+  background: var(--focus);
+  color: var(--focus-text);
+}
